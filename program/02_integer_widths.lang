@@ -1,0 +1,17 @@
+// Fixed-width integer declarations and comparisons.
+fn main() -> i32 {
+    let small: i8 = 12;
+    let medium: i16 = 300;
+    let ordinary: i32 = 70000;
+    let wide: i64 = 900000;
+    if small == 12 {
+        if medium == 300 {
+            if ordinary == 70000 {
+                if wide == 900000 {
+                    return 0;
+                }
+            }
+        }
+    }
+    return 1;
+}

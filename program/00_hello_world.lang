@@ -1,0 +1,6 @@
+// Minimal entry-point smoke test.
+// Source Language Specification v0.2 has no string or I/O facilities,
+// so this program returns successfully rather than printing text.
+fn main() -> i32 {
+    return 0;
+}

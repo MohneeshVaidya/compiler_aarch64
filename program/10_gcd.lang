@@ -1,0 +1,19 @@
+// Euclidean greatest-common-divisor algorithm.
+fn gcd(a: i64, b: i64) -> i64 {
+    let x: i64 = a;
+    let y: i64 = b;
+    for y != 0 {
+        let remainder: i64 = x % y;
+        x = y;
+        y = remainder;
+    }
+    return x;
+}
+
+fn main() -> i32 {
+    if gcd(252, 105) == 21 {
+        return 0;
+    } else {
+        return 1;
+    }
+}

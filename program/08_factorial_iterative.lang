@@ -1,0 +1,13 @@
+// Iterative factorial using a local accumulator.
+fn main() -> i32 {
+    let n: i64 = 10;
+    let result: i64 = 1;
+    for let i: i64 = 1; i <= n; i = i + 1 {
+        result = result * i;
+    }
+    if result == 3628800 {
+        return 0;
+    } else {
+        return 1;
+    }
+}

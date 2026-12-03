@@ -1,0 +1,17 @@
+// Global variables and constants.
+let global_counter: i64 = 40;
+const global_offset: i64 = 2;
+
+fn increment_global() -> i64 {
+    global_counter = global_counter + 1;
+    return global_counter;
+}
+
+fn main() -> i32 {
+    let value: i64 = increment_global();
+    if value == global_offset + 39 {
+        return 0;
+    } else {
+        return 1;
+    }
+}

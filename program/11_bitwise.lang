@@ -1,0 +1,16 @@
+// Bitwise operators and shifts.
+fn main() -> i32 {
+    let a: u32 = 12;
+    let b: u32 = 10;
+    let both: u32 = a & b;
+    let either: u32 = a | b;
+    let different: u32 = a ^ b;
+    let shifted: u32 = a << 2;
+    let restored: u32 = shifted >> 2;
+    let combined: u32 = both + either + different + restored;
+    if combined == 40 {
+        return 0;
+    } else {
+        return 1;
+    }
+}

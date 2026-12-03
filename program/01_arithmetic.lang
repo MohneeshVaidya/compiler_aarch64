@@ -1,0 +1,16 @@
+// Integer arithmetic and operator precedence.
+fn main() -> i32 {
+    let a: i32 = 20;
+    let b: i32 = 6;
+    let sum: i32 = a + b;
+    let difference: i32 = a - b;
+    let product: i32 = a * b;
+    let quotient: i32 = a / b;
+    let remainder: i32 = a % b;
+    let result: i32 = sum + difference + product + quotient + remainder;
+    if result == 165 {
+        return 0;
+    } else {
+        return 1;
+    }
+}

@@ -1,0 +1,11 @@
+// Address-of and dereference for a stack local.
+fn main() -> i32 {
+    let value: i64 = 41;
+    let pointer: *i64 = &value;
+    *pointer = *pointer + 1;
+    if value == 42 {
+        return 0;
+    } else {
+        return 1;
+    }
+}

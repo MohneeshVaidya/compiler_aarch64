@@ -1,0 +1,18 @@
+// Several simultaneously live values to exercise register allocation.
+fn weighted_sum(a: i64, b: i64, c: i64, d: i64, e: i64, f: i64) -> i64 {
+    let v0: i64 = a * 2;
+    let v1: i64 = b * 3;
+    let v2: i64 = c * 5;
+    let v3: i64 = d * 7;
+    let v4: i64 = e * 11;
+    let v5: i64 = f * 13;
+    return v0 + v1 + v2 + v3 + v4 + v5;
+}
+
+fn main() -> i32 {
+    if weighted_sum(1, 1, 1, 1, 1, 1) == 41 {
+        return 0;
+    } else {
+        return 1;
+    }
+}

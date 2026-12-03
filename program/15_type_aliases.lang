@@ -1,0 +1,16 @@
+// Transparent type aliases.
+type Count = i64;
+type AddFunction = fn(i64, i64) -> i64;
+
+fn add(a: Count, b: Count) -> Count {
+    return a + b;
+}
+
+fn main() -> i32 {
+    let answer: Count = add(19, 23);
+    if answer == 42 {
+        return 0;
+    } else {
+        return 1;
+    }
+}
